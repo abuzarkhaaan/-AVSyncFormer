@@ -36,22 +36,6 @@ python scripts/validate_repository.py
 pytest
 ```
 
-## Generated Artifacts
-
-The workflow writes deterministic outputs to:
-
-- `artifacts/checkpoints/pytorch/small_avsyncformer_demo.pt`
-- `artifacts/checkpoints/keras_h5/small_avsyncformer_compatibility.h5`
-- `artifacts/databases/avsyncformer_results.sqlite`
-- `artifacts/results/model_scores.csv`
-- `artifacts/results/reconstruction_scores.csv`
-- `artifacts/results/synchronization_scores.csv`
-- `artifacts/results/temporal_scores.csv`
-- `artifacts/results/ablation_scores.csv`
-- `artifacts/results/cross_dataset_scores.csv`
-- `artifacts/figures/architecture_overview.png`
-- `artifacts/figures/preprocessing_pipeline.png`
-- `artifacts/figures/generated_mouth_sequence_panel.png`
 
 ## Model Architecture
 
