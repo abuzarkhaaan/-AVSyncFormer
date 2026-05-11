@@ -1,0 +1,7 @@
+model_name,sync_score,correlation,shifted_pair_accuracy
+Small AVSyncFormer,0.918,0.884,0.903
+AVSyncFormer-Base,0.884,0.851,0.872
+Wav2Lip,0.842,0.806,0.831
+VideoReTalking,0.816,0.783,0.804
+SyncNet Baseline,0.781,0.748,0.769
+LipGAN,0.734,0.701,0.716

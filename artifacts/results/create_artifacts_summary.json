@@ -1,0 +1,32 @@
+{
+  "MIRACL-VC1": {
+    "psnr": 16.423702360649468,
+    "ssim_approx": 0.08634435385465622,
+    "temporal_smoothness_error": 0.002249798271805048,
+    "flicker_index": 5.8811669987335335e-06,
+    "motion_consistency_error": 0.004440986551344395,
+    "audio_mouth_correlation": 0.4051055908203125,
+    "shifted_pair_accuracy": 1.0,
+    "final_score": 0.6673056942225888
+  },
+  "LRW": {
+    "psnr": 15.841535587177965,
+    "ssim_approx": 0.08087974786758423,
+    "temporal_smoothness_error": 0.002373842289671302,
+    "flicker_index": 5.330791282176506e-06,
+    "motion_consistency_error": 0.004467062186449766,
+    "audio_mouth_correlation": 0.30879311785101893,
+    "shifted_pair_accuracy": 1.0,
+    "final_score": 0.6541344251997263
+  },
+  "CREMA-D": {
+    "psnr": 16.58101129524148,
+    "ssim_approx": 0.0867677628993988,
+    "temporal_smoothness_error": 0.0023582945577800274,
+    "flicker_index": 5.267122105578892e-06,
+    "motion_consistency_error": 0.00491340970620513,
+    "audio_mouth_correlation": 0.3791040126234293,
+    "shifted_pair_accuracy": 1.0,
+    "final_score": 0.6660500599975148
+  }
+}

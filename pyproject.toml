@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "small-avsyncformer"
+version = "0.1.0"
+description = "Compact reproducible repository for speech-driven synchronized mouth-region generation."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Small AVSyncFormer Maintainers" }]
+dependencies = [
+  "numpy",
+  "pandas",
+  "matplotlib",
+  "pillow",
+  "pyyaml",
+  "h5py",
+  "torch",
+  "scikit-image",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

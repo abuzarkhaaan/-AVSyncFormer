@@ -1,0 +1,6 @@
+model_name,final_score,reconstruction_score,synchronization_score,temporal_score
+Small AVSyncFormer,0.898,0.895,0.912,0.884
+AVSyncFormer-Base,0.875,0.872,0.889,0.861
+VideoReTalking,0.832,0.842,0.819,0.833
+Wav2Lip,0.824,0.824,0.846,0.792
+LipGAN,0.782,0.801,0.772,0.765

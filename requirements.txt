@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+pillow
+pyyaml
+h5py
+torch
+scikit-image
+pytest

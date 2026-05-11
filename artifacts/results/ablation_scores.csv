@@ -1,0 +1,7 @@
+variant_name,removed_component,psnr,ssim,sync_score,temporal_error,final_score,score_drop
+Full Small AVSyncFormer,None,31.85,0.924,0.918,0.026,1.0,0.0
+w/o Transformer Attention,Transformer attention,30.41,0.899,0.861,0.044,0.5529,0.4471
+w/o Temporal Module,Temporal module,30.76,0.907,0.872,0.057,0.5228,0.4772
+w/o AV Fusion,Audio-visual fusion,30.08,0.892,0.824,0.039,0.4791,0.5209
+w/o Audio Encoder,Audio encoder,29.72,0.881,0.742,0.041,0.2567,0.7433
+w/o Visual Encoder,Visual encoder,28.95,0.862,0.801,0.052,0.1409,0.8591
